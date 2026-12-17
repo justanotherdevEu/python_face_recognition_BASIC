@@ -1,6 +1,6 @@
 # python_face_recognition_BASIC
 #   remember, this code was made mostly with ChatGPT3, so it's unproven to be secure if it's running on any server. Imagine one photo from given outlinks are infected or any other stuff.
-#   Then this code comes with no cybersecurity nor any other type of guarantee
+#   Then this code comes with no cybersecurity checks nor any other type of guarantee
 mind this code, normally only works on Linux, so, before executing,  there are few requisites:
 
 - install wheel ( pip instal wheel) in Linux terminal
